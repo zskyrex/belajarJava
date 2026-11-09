@@ -10,7 +10,7 @@ package Modul13;
  */
 public class Looping2 {
     public static void main(String[] args) {
-        int bilangan = 1;
+        int bilangan = 25;
         while (bilangan < 21) {
             System.out.print(bilangan + ", ");
             bilangan++;
