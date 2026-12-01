@@ -1,8 +1,10 @@
 Modul13\HargaPerLiter.class
 Modul11\Animals.class
 Modul14\kualitasMangga.class
+Modul19\SortingLab3.class
 Modul11\diskonBarang.class
 Modul18\Modul18_nomor3.class
+SearchingLab\SearchingLab.class
 ModulIV\truePal.class
 Modul14\looping1.class
 Modul12\Switchdemo.class
@@ -53,6 +55,7 @@ Modul12\bonusKaryawan.class
 Modul12\PersamaanKuadrat.class
 Modul14\data2.class
 ModulIV\BungaBank.class
+UTS\KasirTokoBaju.class
 Modul17\Modul17_nomor2.class
 Modul16\Loop3.class
 Modul11\MyClass1.class
@@ -69,6 +72,7 @@ Modul13\Looping4.class
 Modul11\ganjilGenap1.class
 Modul16\nomor4.class
 Modul19\SortingLab.class
+Modul19\SortingLab4.class
 Modul14\looping2.class
 Modul14\statProb.class
 Modul16\nomor3.class
@@ -87,3 +91,4 @@ Modul09\Tampil1.class
 Modul12\SwitchDemoInput.class
 Modul14\nilaiTotal.class
 Modul18\Modul18_nomor4.class
+SearchingLab\KasirToko.class
